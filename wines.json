@@ -12,7 +12,14 @@
     "drinkFrom": 2026,
     "drinkUntil": 2035,
     "purchasePrice": 20,
-    "notes": "Four bottles purchased November 16, 2026 at approximately $20 each; fifth bottle purchase price/date unknown. Drinking window is an estimate. Tasting note (November 17, 2026): Opened up nicely after sitting out approximately 15–20 minutes."
+    "notes": "Four bottles purchased November 16, 2026 at approximately $20 each; fifth bottle purchase price/date unknown. Drinking window is an estimate. Tasting note (November 17, 2026): Opened up nicely after sitting out approximately 15–20 minutes.",
+    "opened": [
+      {
+        "date": "2026-11-17",
+        "quantity": 2,
+        "notes": "Opened up nicely after approximately 15–20 minutes of air."
+      }
+    ]
   },
   {
     "id": "W002",
@@ -264,6 +271,13 @@
     "drinkFrom": null,
     "drinkUntil": null,
     "preferredGlass": "Small sake cup / wine glass",
-    "notes": "Bottling date, drinking window and exact producer unverified. Tracked as sake, not wine. Consumed; reported November 26, 2026. Archived at zero quantity."
+    "notes": "Bottling date, drinking window and exact producer unverified. Tracked as sake, not wine. Consumed; reported November 26, 2026. Archived at zero quantity.",
+    "opened": [
+      {
+        "date": "2026-11-26",
+        "quantity": 1,
+        "notes": "Consumption reported on this date; exact opening date not confirmed."
+      }
+    ]
   }
 ]
