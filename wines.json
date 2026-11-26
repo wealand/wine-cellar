@@ -259,11 +259,11 @@
     "country": "Japan",
     "grape": "Rice",
     "type": "Sake",
-    "quantity": 1,
+    "quantity": 0,
     "location": "Rack",
     "drinkFrom": null,
     "drinkUntil": null,
     "preferredGlass": "Small sake cup / wine glass",
-    "notes": "Bottling date, drinking window and exact producer unverified. Tracked as sake, not wine."
+    "notes": "Bottling date, drinking window and exact producer unverified. Tracked as sake, not wine. Consumed; reported November 26, 2026. Archived at zero quantity."
   }
 ]
