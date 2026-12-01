@@ -7,7 +7,7 @@
     "region": "Tuscany",
     "country": "Italy",
     "grape": "Sangiovese",
-    "quantity": 3,
+    "quantity": 2,
     "location": "Rack",
     "drinkFrom": 2026,
     "drinkUntil": 2035,
@@ -18,6 +18,11 @@
         "date": "2026-11-17",
         "quantity": 2,
         "notes": "Opened up nicely after approximately 15–20 minutes of air."
+      },
+      {
+        "date": "2026-11-30",
+        "quantity": 1,
+        "notes": "Opened for evening drinking."
       }
     ]
   },
